@@ -7,7 +7,7 @@ To start analysing ctm.bpch output using the tools in MChem_tools just take the 
 git clone git@github.com:tsherwen/MChem_tools.git
 
 (2) Run a python script to plot output in the MChem_tools directory
-python MChem_bpch_plotter.py <run directory of containing ctm.bpch files to analyse>
+python MChem_bpch_plotter.py "run directory of containing ctm.bpch files to analyse"
 
 NetCDF files
 This programme uses a python script called bpch2netCDF.py  to convert the ctm.bpch files to a NetCDF named "ctm.nc". This is done to allow for allow for opening of only parts of file to save time/memory, that is not possible with ctm.bpch format. This allow allows for use of numerous packages developed to work with NetCDF files ( e.g. ncdump, panopoly, ...)
@@ -21,7 +21,7 @@ In the directory that contains the MChem_tools folder you can now write programm
 e.g. like the pseudo code script below
 from MChem_tools.MChem_tools import *
 
-wd = "<run directory of containing ctm.bpch files to analyse>"
+wd = "run directory of containing ctm.bpch files to analyse"
 
 setup variables 
 list_of_species =  ['NO', 'O3', 'PAN', 'CO', 'ALK4']
