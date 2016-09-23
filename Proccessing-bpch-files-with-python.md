@@ -21,7 +21,7 @@ In the directory that contains the MChem_tools folder you can now write programm
 e.g. like the pseudo code script below
 from MChem_tools.MChem_tools import *
 
-wd = <run directory of containing ctm.bpch files to analyse>
+wd = "<run directory of containing ctm.bpch files to analyse>"
 
 setup variables 
 list_of_species =  ['NO', 'O3', 'PAN', 'CO', 'ALK4']
