@@ -23,13 +23,13 @@ from MChem_tools.MChem_tools import *
 
 wd = <run directory of containing ctm.bpch files to analyse>
 
-# setup variables 
+setup variables 
 list_of_species =  ['NO', 'O3', 'PAN', 'CO', 'ALK4']
 
-# convert to Iris Cube form 
+convert to Iris Cube form 
 list_of_species = ['IJ_AVG_S__'+i for i in list_of_species ]
 
-# this will return data as a 5D array ( species, lon, lat, alt, time)
+this will return data as a 5D array ( species, lon, lat, alt, time)
 data = get_GC_output( wd, vars=list_of_species )
 
 The programmes/functions in MChem_tools are by no means exhaustive and are merely examples for methods to analyse ctm.bpch output. There are several other tools within MChem_tools that may be of use, including a programme to 2D map videos (animate_array.py).
