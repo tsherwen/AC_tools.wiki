@@ -35,6 +35,6 @@ data = get_GC_output( wd, vars=list_of_species )
 The programmes/functions in MChem_tools are by no means exhaustive and are merely examples for methods to analyse ctm.bpch output. There are several other tools within MChem_tools that may be of use, including a programme to 2D map videos (animate_array.py).
 
 Using PyGChem directly
-To use PyGChem directly there is detailed support documentation here. This documentation includes ipython workbooks explaining how to use PyGChem to work with datasets ( aka standard GEOS-Chem ctm.bpch output ) and emissions ( aka standard GEOS-Chem HEMCO output).
+To use PyGChem directly there is detailed support documentation here: http://nbviewer.jupyter.org/github/benbovy/PyGChem_examples/blob/master/Index.ipynb. This documentation includes ipython workbooks explaining how to use PyGChem to work with datasets ( aka standard GEOS-Chem ctm.bpch output ) and emissions ( aka standard GEOS-Chem HEMCO output).
 
-If you wish to use PyGChem on your own computer as well earth0, there is a installation guide here.
+If you wish to use PyGChem on your own computer as well earth0, there is a installation guide here: http://nbviewer.jupyter.org/github/benbovy/PyGChem_examples/blob/master/Installation.ipynb.
