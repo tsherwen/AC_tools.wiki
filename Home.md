@@ -6,7 +6,16 @@ The the module is currently being updated to pull together Ben's GC_tools and To
 
 ## Use
 
-This module aims to be portable and just be present as a "submodule" with a users directory of scripts. 
+This module aims to be portable and just be present as a "submodule" with a users directory of scripts. To use this code please recursively clone the repository as below:
+
+e.g. 
+
+git clone --recursive https://github.com/tsherwen/MChem_tools.git
+
+And to update:
+
+git submodule update --recursive
+
 
 To be able to access these modules from any place, add the following to your $HOME/.bashrc file: Where AC_tools is the location you downloaded the AC_tools folder.
 
