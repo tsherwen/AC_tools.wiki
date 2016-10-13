@@ -10,7 +10,7 @@ This module aims to be portable and just be present as a "submodule" with a user
 
 e.g. 
 
-git clone --recursive https://github.com/tsherwen/MChem_tools.git
+git clone --recursive https://github.com/tsherwen/AC_tools.git
 
 And to update:
 
