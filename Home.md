@@ -22,21 +22,21 @@ or, you can install via pip directly from git::
 
 To develop or contribute, you can install the package as above but in develop mode as below. 
 
-    git clone --recursive https://github.com/tsherwen/AC_tools.git
+    $ git clone --recursive https://github.com/tsherwen/AC_tools.git
 
-    cd AC_tools
+    $ cd AC_tools
 
-    python setup.py develop    
+    $ python setup.py develop    
 
 You can then create a local branch and make changes. [Pull requests are welcome](https://github.com/tsherwen/AC_tools/pulls). 
 
-    git checkout -B my_branch 
+    $ git checkout -B my_branch 
 
 and pull any updates from github and then add them on to your local branch. 
 
-    git checkout master
-    git submodule update --recursive
-    git rebase my_branch
+    $ git checkout master
+    $ git submodule update --recursive
+    $ git rebase my_branch
 
 
 ## Setup and requirements
