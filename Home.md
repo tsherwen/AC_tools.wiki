@@ -2,30 +2,46 @@ Welcome to the AC_tools wiki!
 
 Here we keep some more detailed explanations of AC_tools' functionality, examples and rules for content.
 
-The the module is currently being updated to pull together Ben's GC_tools and Tomas' AC_tools/MChem_tools packages. Please feel free to comment, edit, contribute, or point out any issues.  
+The module is currently being updated to use cartopy and have more routines to use [the new NetCDF diagnostics from GEOS-Chem](http://wiki.seas.harvard.edu/geos-chem/index.php/Guide_to_GEOS-Chem_History_diagnostics) 
+http://wiki.seas.harvard.edu/geos-chem/index.php/Guide_to_GEOS-Chem_History_diagnostics. Similarly vestigial python 2 back-compatibility and functions using basemap are being removed.  Please feel free to comment, edit, contribute, or point out any issues.  
 
 ## Use
 
-This module aims to be portable and just be present as a "submodule" with a users directory of scripts. To use this code please recursively clone the repository as below:
+**AC_Tools** is currently only installable from source. To do this, you
+can either clone the source directory and manually install::
 
-e.g. 
+    $ git clone https://github.com/tsherwen/AC_tools.git
+    $ cd AC_tools
+    $ python setup.py install
 
-git clone --recursive https://github.com/tsherwen/AC_tools.git
+or, you can install via pip directly from git::
 
-And to update:
+    $ pip install git+https://github.com/tsherwen/AC_tools.git
 
-git submodule update --recursive
+## Develop / contribute
 
+To develop or contribute, you can install the package as above but in develop mode as below. 
 
-To be able to access these modules from any place, add the following to your $HOME/.bashrc file: Where AC_tools is the location you downloaded the AC_tools folder.
+    git clone --recursive https://github.com/tsherwen/AC_tools.git
 
-To add AC_tools to python path, add the line below to bashrc export PYTHONPATH=${PYTHONPATH}:$HOME/AC_tools
+    cd AC_tools
 
+    python setup.py develop    
+
+You can then create a local branch and make changes. [Pull requests are welcome](https://github.com/tsherwen/AC_tools/pulls). 
+
+    git checkout -B my_branch 
+
+and pull any updates from github and then add them on to your local branch. 
+
+    git checkout master
+    git submodule update --recursive
+    git rebase my_branch
 
 
 ## Setup and requirements
 
-AC_tools uses a variety of python packages that are are easy to install via distributions such as Annoconda and Enthought. Available here: https://www.continuum.io/downloads
+AC_tools uses a variety of python packages that are easy to install via distributions such as Anaconda and Enthought. Available here: https://www.continuum.io/downloads
 
 Additionally NetCDF4, iris, basemap and pyhdf are required. These can also be obtained via anaconda (e.g. using the command "conda install netcdf4" )
 
