@@ -21,9 +21,11 @@ or either clone the source directory and manually install (see below). However, 
 
 ## Develop / contribute
 
-To develop or contribute, you can install the package as above but in edittable mode (`-e`) as below. 
+To develop or contribute, you can install the package as above but in editable mode (`--editable`) as below. 
 
-    $ pip install -e git+https://github.com/tsherwen/AC_tools.git
+    $ git clone https://github.com/tsherwen/AC_tools.git
+    $ cd AC_tools
+    $ pip install --editable .
 
 You can then create a local branch and make changes. [Pull requests are welcome](https://github.com/tsherwen/AC_tools/pulls). 
 
