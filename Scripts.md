@@ -1,18 +1,14 @@
-A few examples and scripts that have proved useful are included in the folder Scripts. More detail information is present in the scripts themselves (e.g. using  help()).
+A few examples and scripts that have proved useful are included in the folder Scripts. More detail information is present in the scripts themselves (e.g. using `help()`).
 
 
 # bpch2netCDF.py 
-Programme to convert multiple bpch files to a single netCDF. This is portable and can be called as post run script or directly at command line.
-
-# Monthly Run
-Script to split GEOS-Chem run into monthly jobs is in directory 'monthly_run'.
-See separate README in directory for more details. This script was written by Ben and is imported here as sub module for convenience (https://github.com/bn506/monthly-run).
+Programme to convert multiple bpch files to a single netCDF. This is portable and can be called as post-run script or directly at the command line.
 
 # Basic_planeflight_plotter.py 
 Plots up GEOS-Chem planeflight output as timeseries plots.
 
 # Basic_GEOSChem_bpch_plotter.py 
-Plots up GEOS-Chem ctm.bpch as 2D maps using PyGChem. This programme can alsoo calculate tropospheric burdens.
+Plots up GEOS-Chem ctm.bpch as 2D maps using PyGChem. This programme can also calculate tropospheric burdens.
 
 # Animate array
 Animates a NetCDF file.
