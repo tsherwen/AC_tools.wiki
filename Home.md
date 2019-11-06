@@ -8,25 +8,22 @@ http://wiki.seas.harvard.edu/geos-chem/index.php/Guide_to_GEOS-Chem_History_diag
 ## Use
 
 **AC_Tools** is currently only installable from source. To do this, you
-can either clone the source directory and manually install::
+can install via pip directly from git::
+
+    $ pip install git+https://github.com/tsherwen/AC_tools.git
+
+or either clone the source directory and manually install (see below). However, the former approach is recommended for reasons including that it will automatically download the dependencies and track their metadata.
 
     $ git clone https://github.com/tsherwen/AC_tools.git
     $ cd AC_tools
     $ python setup.py install
 
-or, you can install via pip directly from git::
-
-    $ pip install git+https://github.com/tsherwen/AC_tools.git
 
 ## Develop / contribute
 
-To develop or contribute, you can install the package as above but in develop mode as below. 
+To develop or contribute, you can install the package as above but in edittable mode (`-e`) as below. 
 
-    $ git clone --recursive https://github.com/tsherwen/AC_tools.git
-
-    $ cd AC_tools
-
-    $ python setup.py develop    
+    $ pip install -e git+https://github.com/tsherwen/AC_tools.git
 
 You can then create a local branch and make changes. [Pull requests are welcome](https://github.com/tsherwen/AC_tools/pulls). 
 
@@ -41,11 +38,8 @@ and pull any updates from github and then add them on to your local branch.
 
 ## Setup and requirements
 
-AC_tools uses a variety of python packages that are easy to install via distributions such as Anaconda and Enthought. Available here: https://www.continuum.io/downloads
+AC_tools uses existing python packages, which are installed by default when using pip to install. 
 
-Additionally NetCDF4, iris, basemap and pyhdf are required. These can also be obtained via anaconda (e.g. using the command "conda install netcdf4" )
+It is recommended to use AC_tools in a virtual environment (e.g. [see this guide to setting one up](http://www.danielrothenberg.com/gcpy/getting_started.html)). Existing scientific python distributions such as [Anaconda](https://www.continuum.io/downloads) and [Enthought](https://assets.enthought.com/downloads/) are available.
 
-The code uses Benoit Bovy's PyGChem code to convert GEOSChem output files (ctm.bpch) to NetCDF. This code is available via GitHub (https://github.com/benbovy/PyGChem/) and easy to install as described in links below.
-
-Overview of PyGChem: http://nbviewer.jupyter.org/github/benbovy/PyGChem_examples/blob/master/Index.ipynb
-Installation guide: http://nbviewer.jupyter.org/github/benbovy/PyGChem_examples/blob/master/Installation.ipynb
+Older parts of the code use [Benoit Bovy's PyGChem code](http://nbviewer.jupyter.org/github/benbovy/PyGChem_examples/blob/master/Index.ipynb) to convert GEOSChem output files (ctm.bpch) to NetCDF. This code is available via GitHub (https://github.com/benbovy/PyGChem/) and easy to install ([as described here](http://nbviewer.jupyter.org/github/benbovy/PyGChem_examples/blob/master/Installation.ipynb)). New parts of the code do not require this and will not download this package. 
