@@ -1,9 +1,3 @@
-# NetCDF files
-
-
-
-
-
 # ctm.bpch files
 Pre versions 12, GEOS-Chem outputs binary files containing diagnostics information called ctm.bpch files to the run directory. We can convert this output using a python package called PyGChem to NetCDF files, which are more portable and allow us to use more tools to work with them. 
 
